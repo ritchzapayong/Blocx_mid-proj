@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Assemble a complete PC in 3D. Drag components into the correct slots and learn how they fit together.">
+  <title>Assembly Simulator — PCBuild3D</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="/" class="nav-logo">
+        <div class="logo-icon">🖥️</div>
+        <span>PCBuild3D</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/">🏠 Home</a></li>
+        <li><a href="/components">🔧 Components</a></li>
+        <li><a href="/assembly" class="active">🛠️ Assembly</a></li>
+        <li><a href="/learn">📚 Learn</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="assembly-layout">
+    <!-- Sidebar -->
+    <div class="assembly-sidebar">
+      <h2>🛠️ PC Assembly</h2>
+      <p class="subtitle">Click a component below then click on the highlighted slot in the 3D view to place it.</p>
+
+      <div class="progress-bar-container">
+        <div class="progress-label">
+          <span>Assembly Progress</span>
+          <span id="progressText">0 / 6</span>
+        </div>
+        <div class="progress-bar">
+          <div class="fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="component-list" id="componentList">
+        <!-- Populated by JS -->
+      </div>
+
+      <div style="margin-top: 1.5rem;">
+        <button class="btn btn-secondary" id="resetBtn" style="width:100%;justify-content:center;">🔄 Reset Assembly</button>
+      </div>
+    </div>
+
+    <!-- Main 3D Area -->
+    <div class="assembly-main">
+      <div class="assembly-canvas" id="assemblyCanvas"></div>
+      <div class="assembly-tooltip" id="assemblyTooltip">
+        <h4 id="tooltipTitle"></h4>
+        <p id="tooltipDesc"></p>
+      </div>
+      <div class="assembly-controls">
+        <button class="ctrl-btn" id="rotateLeftBtn">⟲ Rotate Left</button>
+        <button class="ctrl-btn" id="rotateRightBtn">⟳ Rotate Right</button>
+        <button class="ctrl-btn" id="resetViewBtn">⟐ Reset View</button>
+        <button class="ctrl-btn" id="disassembleBtn">🔧 Disassemble All</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="/js/main.js"></script>
+  <script src="/js/components3d.js"></script>
+  <script src="/js/assembly.js"></script>
+</body>
+</html>

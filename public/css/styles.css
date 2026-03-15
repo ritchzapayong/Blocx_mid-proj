@@ -155,14 +155,16 @@ a:hover {
 }
 
 .nav-logo .logo-icon {
-  width: 36px;
-  height: 36px;
-  background: var(--gradient-main);
+  width: 42px;
+  height: 342px;
   border-radius: var(--radius-sm);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.1rem;
+  overflow: hidden;
+}
+
+.nav-logo .logo-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .nav-logo span {

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Explore 3D models of computer hardware components. Rotate, zoom, and inspect CPUs, GPUs, RAM, motherboards and more.">
   <title>Components — ARDENT</title>
-  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
 <body>
@@ -13,15 +13,16 @@
   <!-- Navigation -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="/" class="nav-logo">
-        <div class="logo-icon"><img src="/images/ARDENT_logo.png" alt="ARDENT Logo"></div>
+      <a href="index.php" class="nav-logo">
+        <div class="logo-icon"><img src="images/ARDENT_logo.png" alt="ARDENT Logo"></div>
         <span>ARDENT</span>
       </a>
       <ul class="nav-links" id="navLinks">
-        <li><a href="/"><i class="bi bi-house-fill"></i> Home</a></li>
-        <li><a href="/components" class="active"><i class="bi bi-tools"></i> Components</a></li>
-        <li><a href="/assembly"><i class="bi bi-wrench"></i> Assembly</a></li>
-        <li><a href="/learn"><i class="bi bi-book"></i> Learn</a></li>
+        <li><a href="index.php"><i class="bi bi-house-fill"></i> Home</a></li>
+        <li><a href="components.php" class="active"><i class="bi bi-tools"></i> Components</a></li>
+        <li><a href="assembly.php"><i class="bi bi-wrench"></i> Assembly</a></li>
+        <li><a href="library.php"><i class="bi bi-book"></i> Library</a></li>
+        <li><a href="learn.php"><i class="bi bi-book"></i> Learn</a></li>
       </ul>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
@@ -69,12 +70,13 @@
   </div>
 
   <footer class="footer">
-    <p>© 2026 <a href="/">ARDENT</a> — Computer Hardware Interactive Review and Simulator</p>
+    <p>© 2026 <a href="index.php">ARDENT</a> — Computer Hardware Interactive Review and Simulator</p>
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="/js/main.js"></script>
-  <script src="/js/components3d.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/components3d.js"></script>
+
   <script>
     // Components Page Logic
     (async function() {

@@ -20,6 +20,10 @@ app.get('/assembly', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'assembly.html'));
 });
 
+app.get('/library', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'library.php'));
+});
+
 app.get('/learn', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'learn.html'));
 });

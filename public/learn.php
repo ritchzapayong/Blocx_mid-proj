@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Learn about computer hardware components with interactive educational content and quizzes.">
   <title>Learn — ARDENT</title>
-  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
 <body>
@@ -13,15 +13,16 @@
   <!-- Navigation -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="/" class="nav-logo">
-        <div class="logo-icon"><img src="/images/ARDENT_logo.png" alt="ARDENT Logo"></div>
+      <a href="index.php" class="nav-logo">
+        <div class="logo-icon"><img src="images/ARDENT_logo.png" alt="ARDENT Logo"></div>
         <span>ARDENT</span>
       </a>
       <ul class="nav-links" id="navLinks">
-        <li><a href="/"><i class="bi bi-house-fill"></i> Home</a></li>
-        <li><a href="/components"><i class="bi bi-tools"></i> Components</a></li>
-        <li><a href="/assembly"><i class="bi bi-wrench"></i> Assembly</a></li>
-        <li><a href="/learn" class="active"><i class="bi bi-book"></i> Learn</a></li>
+        <li><a href="index.php"><i class="bi bi-house-fill"></i> Home</a></li>
+        <li><a href="components.php"><i class="bi bi-tools"></i> Components</a></li>
+        <li><a href="assembly.php"><i class="bi bi-wrench"></i> Assembly</a></li>
+        <li><a href="library.php"><i class="bi bi-book"></i> Library</a></li>
+        <li><a href="learn.php" class="active"><i class="bi bi-book"></i> Learn</a></li>
       </ul>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
@@ -58,10 +59,10 @@
   </section>
 
   <footer class="footer">
-    <p>© 2026 <a href="/">ARDENT</a> — Computer Hardware Interactive Review and Simulator</p>
+    <p>© 2026 <a href="index.php">ARDENT</a> — Computer Hardware Interactive Review and Simulator</p>
   </footer>
 
-  <script src="/js/main.js"></script>
-  <script src="/js/learn.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/learn.js"></script>
 </body>
 </html>

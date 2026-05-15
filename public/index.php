@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Interactive 3D Computer Hardware Learning Simulator - Explore, assemble, and learn about computer components in a stunning 3D environment.">
   <title>PC Hardware 3D — Interactive Computer Learning Simulator</title>
-  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
 <body>
@@ -13,15 +13,16 @@
   <!-- Navigation -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="/" class="nav-logo">
-        <div class="logo-icon"><img src="/images/ARDENT_logo.png" alt="ARDENT Logo"></div>
+      <a href="index.php" class="nav-logo">
+        <div class="logo-icon"><img src="images/ARDENT_logo.png" alt="ARDENT Logo"></div>
         <span>ARDENT</span>
       </a>
       <ul class="nav-links" id="navLinks">
-        <li><a href="/" class="active"><i class="bi bi-house-fill"></i> Home</a></li>
-        <li><a href="/components"><i class="bi bi-tools"></i> Components</a></li>
-        <li><a href="/assembly"><i class="bi bi-wrench"></i> Assembly</a></li>
-        <li><a href="/learn"><i class="bi bi-book"></i> Learn</a></li>
+        <li><a href="index.php" class="active"><i class="bi bi-house-fill"></i> Home</a></li>
+        <li><a href="components.php"><i class="bi bi-tools"></i> Components</a></li>
+        <li><a href="assembly.php"><i class="bi bi-wrench"></i> Assembly</a></li>
+        <li><a href="library.php"><i class="bi bi-book"></i> Library</a></li>
+        <li><a href="learn.php"><i class="bi bi-book"></i> Learn</a></li>
       </ul>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
@@ -44,8 +45,8 @@
       </h1>
       <p>Explore, assemble, and understand every component of a computer system through an immersive, interactive 3D simulator.</p>
       <div class="hero-buttons">
-        <a href="/assembly" class="btn btn-primary"><i class="bi bi-wrench"></i> Start Assembling</a>
-        <a href="/components" class="btn btn-secondary"><i class="bi bi-search"></i> Explore Components</a>
+        <a href="assembly.html" class="btn btn-primary"><i class="bi bi-wrench"></i> Start Assembling</a>
+        <a href="components.html" class="btn btn-secondary"><i class="bi bi-search"></i> Explore Components</a>
       </div>
       <div id="heroCanvas" class="canvas-container" style="height: 400px; margin-top: 3rem; border: 1px solid rgba(6,182,212,0.15);"></div>
     </div>
@@ -137,12 +138,12 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <p>© 2026 <a href="/">ARDENT</a> — Computer Hardware Interactive Review and Simulator</p>
+    <p>© 2026 <a href="index.php">ARDENT</a> — Computer Hardware Interactive Review and Simulator</p>
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="/js/main.js"></script>
-  <script src="/js/components3d.js"></script>
-  <script src="/js/home.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/components3d.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>

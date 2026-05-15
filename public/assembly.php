@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Assemble a complete PC in 3D. Drag components into the correct slots and learn how they fit together.">
   <title>Assembly Simulator — ARDENT</title>
-  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 </head>
 <body>
@@ -13,15 +13,16 @@
   <!-- Navigation -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="/" class="nav-logo">
-        <div class="logo-icon"><img src="/images/ARDENT_logo.png" alt="ARDENT Logo"></div>
+      <a href="index.php" class="nav-logo">
+        <div class="logo-icon"><img src="images/ARDENT_logo.png" alt="ARDENT Logo"></div>
         <span>ARDENT</span>
       </a>
       <ul class="nav-links" id="navLinks">
-        <li><a href="/"><i class="bi bi-house-fill"></i> Home</a></li>
-        <li><a href="/components"><i class="bi bi-tools"></i> Components</a></li>
-        <li><a href="/assembly" class="active"><i class="bi bi-wrench"></i> Assembly</a></li>
-        <li><a href="/learn"><i class="bi bi-book"></i> Learn</a></li>
+        <li><a href="index.php"><i class="bi bi-house-fill"></i> Home</a></li>
+        <li><a href="components.php"><i class="bi bi-tools"></i> Components</a></li>
+        <li><a href="assembly.php" class="active"><i class="bi bi-wrench"></i> Assembly</a></li>
+        <li><a href="library.php"><i class="bi bi-book"></i> Library</a></li>
+        <li><a href="learn.php"><i class="bi bi-book"></i> Learn</a></li>
       </ul>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
@@ -71,8 +72,8 @@
   </div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="/js/main.js"></script>
-  <script src="/js/components3d.js"></script>
-  <script src="/js/assembly.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/components3d.js"></script>
+  <script src="js/assembly.js"></script>
 </body>
 </html>
